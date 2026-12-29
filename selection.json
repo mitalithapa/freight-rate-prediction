@@ -1,0 +1,18 @@
+{
+  "standard": {
+    "catboost": {
+      "depth": 4,
+      "learning_rate": 0.1,
+      "iterations": 300
+    },
+    "cat_share": 0.75
+  },
+  "chart": {
+    "catboost": {
+      "depth": 6,
+      "learning_rate": 0.075,
+      "iterations": 300
+    },
+    "cat_share": 0.25
+  }
+}

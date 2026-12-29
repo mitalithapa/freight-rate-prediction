@@ -1,0 +1,24 @@
+# Only the solution modules, dependencies, configuration and run instructions belong in Git.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/selection.json
+!/src/
+/src/*
+!/src/__init__.py
+!/src/audit.py
+!/src/benchmark.py
+!/src/challengers.py
+!/src/city_checks.py
+!/src/compare.py
+!/src/diagnostics.py
+!/src/features.py
+!/src/models.py
+!/src/pipeline.py
+!/src/predict.py
+!/src/reassess.py
+!/src/replay.py
+!/src/revised.py
+!/src/train.py
+!/src/tune.py
